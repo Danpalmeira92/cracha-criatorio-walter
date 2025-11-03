@@ -1,0 +1,117 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: sans-serif;
+  min-height: 100vh; /* permite crescer */
+  display: flex;
+  justify-content: center;
+  align-items: flex-start; /* importante: não centraliza verticalmente */
+  background: #f0f0f0;
+  padding: 20px;
+}
+
+/* Crachá geral (imagem + formulário) */
+.cracha {
+  display: flex;
+  gap: 10px;
+  background: #dfdede;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  align-items: center; /* evita cortar conteúdo alto */
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  flex-direction: row;
+}
+
+/* Imagem */
+.cracha img {
+  width: 150px;
+  height: auto;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+/* Container do formulário */
+.container {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+/* Área primária do formulário */
+.primaria {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: #f9f9f9;
+  padding: 15px;
+  border-radius: 8px;
+  width: 420px;
+  height: auto; /* importante: permite crescimento */
+}
+
+/* Cada grupo (ul) de inputs */
+.primaria ul {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  list-style: none;
+}
+
+/* Cada campo (label + input) */
+li {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Label e input */
+label {
+  font-size: 12px;
+  margin-bottom: 4px;
+}
+
+input {
+  width: 100%;
+  padding: 6px 8px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+
+/* Botão de salvar PDF */
+button {
+  background-color: green;
+  color: #fff;
+  margin-top: 15px;
+  margin-left: 8px;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  align-self: flex-start;
+}
+
+/* Ajustes para impressão/PDF */
+@media print {
+  body {
+    background: #fff;
+    padding: 0;
+  }
+
+  .cracha {
+    box-shadow: none;
+    padding: 10px;
+    page-break-inside: avoid;
+  }
+
+  .primaria {
+    width: auto;
+  }
+}

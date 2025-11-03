@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Crachas</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="./script.js" />
+  </head>
+  <body>
+    <div class="cracha">
+      <img src="./images/logo.png" alt="Dummy image" />
+
+      <div class="container">
+        <div class="primaria">
+          <ul>
+            <li>
+              <label for="nome">Nome da ave</label>
+              <input name="nome-da-ave" type="text" />
+            </li>
+            <li>
+              <label for="nome-pai">Pai</label>
+              <input name="nome-pai" type="text" />
+            </li>
+            <li>
+              <label for="nome-mae">Mãe</label>
+              <input name="nome-mae" type="text" />
+            </li>
+            <li>
+              <label for="nascimento">Nascimento</label>
+              <input name="nascimento" type="text" />
+            </li>
+            <li>
+              <label for="sexo">Sexo</label>
+              <input name="sexo" type="text" />
+            </li>
+            <li>
+              <label for="genotipo">Número Genotipagem</label>
+              <input name="genotipo" type="text" />
+            </li>
+            <li>
+              <label for="anilha">Anilha</label>
+              <input name="anilha" type="text" />
+            </li>
+            <li>
+              <label for="registro">Registro</label>
+              <input name="registro" type="text" />
+            </li>
+            <li>
+              <label for="proprietario">Proprietário</label>
+              <input name="proprietario" type="text" />
+            </li>
+            <li>
+              <label for="contato">Contato</label>
+              <input name="contato" type="tel" />
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <button id="gerarPDF">Salvar como PDF</button>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+
+    <!-- Seu script separado -->
+    <script src="./script.js"></script>
+  </body>
+</html>
